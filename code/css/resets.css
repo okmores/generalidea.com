@@ -64,7 +64,7 @@ li {list-style-type: none;}
 
 
 body,h1,h2,h3,h4,h5,p,figure,picture {margin: 0;}
-h1,h2,h3,h4,h5 {text-wrap: balance}
+h1,h2,h3,h4,h5 {text-wrap: balance;}
 
 img {
 	vertical-align: middle;
@@ -75,9 +75,7 @@ img {
 
 input, button, textarea, select {font: inherit;}
 
-section {display: block; 
-	/* height: fit-content; */
-}
+section {display: block; }
 
 hr {box-sizing: content-box; height: 0; overflow: visible;}
 
