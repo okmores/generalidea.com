@@ -1,8 +1,4 @@
 
-
-/* ===== UTILITIES ===== */
-/*	Stuff that does stuff with other stuff.  */
-
 // ===== PAGE OBSERVER ===== //
 
 var sitePages = {};
@@ -101,16 +97,13 @@ if (window.visualViewport) {
 }
 
 //	===== PAUSE ======
-//	Generic setTimeout(); if delay arg is omitted,
-//	there will be no delay. The item element should
-//	have dataset.timeoutID on it to facilitate cancelling
-//	the timeout. All timeoutIDs are unique and may
-//	exist simultaneusly.
+//	Generic setTimeout(); if delay arg is omitted, there will be no delay. The item element 
+//	should have dataset.timeoutID on it to facilitate cancelling the timeout. All timeoutIDs 
+//	are unique and may exist simultaneusly.
 
 let timeoutID = 0;
 
 function pause (item, delay) {
-	// console.log(`pause(): ${delay}ms`);
 	return new Promise((resolve) => {
 		timeoutID = setTimeout(() => {
 		  resolve('go');
@@ -134,7 +127,7 @@ function pause (item, delay) {
 
 	for (const element of vault) {
 		// Add option to return entire packet);
-		const found = element.Code;
+		const found = element.Code;		// Code number of media from vault
 		if (found == target) {
 			success = true;
 			console.log(`--> ${element.Code} ${element[item]}`);
