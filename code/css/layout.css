@@ -87,7 +87,6 @@ header {
 	align-self: center;
 }
 
-
 /* --- DICTIONARY --- */
 
 #dictionary .full-page-wrapper {
@@ -145,7 +144,7 @@ header {
 	}
 		
 #pruPic {
-		width: calc(var(--viewport-size-factor) * 0.8);
+		width: calc(var(--viewport-size-factor) * 0.7);
 		margin-left: 1rem;
 		float: right;
 		clear: right;
