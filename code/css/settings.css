@@ -17,7 +17,7 @@ html {
 	--bg-color-5: 		hsl(183, 63%, 35%);
 	--bg-color-dev: 	hsl(1, 41%, 31%);
 
-/* --- MAIN MENU VARS --- */
+/* MAIN MENU */
 
 	--main-menu-font-size: 0.6em;
 	--main-menu-font-weight: 600;
@@ -115,10 +115,10 @@ html {
 
 	--dictionary-main:	hsl(0, 0%, 20%);
 	--dictionary-accent:	hsl(0, 0%, 10%);
-	--dictionary-font-factor: calc((1svw + 1svh) / 2.2);
+	--dictionary-font-factor: calc((1svw + 1svh) / 2.5);
 
 	--link-color:				#20667b;
-	--test-color: 				rgb(32, 208, 32);
+	--test-color: 				hsl(120, 73%, 47%);
 	--accent-color-red: 		hsl(0, 100%, 40%);
 	--accent-color-yellow: 	hsl(56, 85%, 48%);
 
