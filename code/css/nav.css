@@ -1,33 +1,59 @@
 
 /* --- HOME BUTTON --- */
 
+
+#home-btn-wrapper {
+	/* z-index: 1000000; */
+	left: var(--safe-left);
+	top: var(--safe-top);
+	/* padding: 20px; */
+	/* background-color:red; */
+	position: fixed;
+	width: 45px;
+	height: 45px;
+}
+
 #home-btn-container {
-	z-index: 100;
+	
 	/* background-color: var(--main-menu-color); */
 	background-color: var(--main-menu-bg-color);
 	backdrop-filter: var(--backdrop-blur);
-	width: var(--main-menu-width);
+	width: var(--main-menu-icon-size);
 	height: var(--main-menu-icon-size);
 	position: fixed;
-	left: var(--safe-left);
-	top: var(--safe-top);}
+	/* left: var(--safe-left);
+	top: var(--safe-top); */
+	margin: 10px; /* center an item; must have position */
+	/* top: 10px; */
+	/* left: 10px; */
+	border-radius: 50%;
+}
 
 #home-btn {
-	z-index: 100;
+	/* z-index: 100; */
 	position: absolute;
 	filter: var(--main-menu-icon-light);
 	color: var(--body-color);
 	display: block;
-	width: var(--main-menu-icon-size);
-	height: var(--main-menu-icon-size);
+	/* width: var(--main-menu-icon-size); */
+	/* height: var(--main-menu-icon-size); */
 	scale: var(--main-menu-icon-scale);
 	margin: 0px; /* center an item; must have position */
 	top: 0px;
 	left: 0px;} 
+/* 
+#home-btn-container :hover {
+	scale: 140%;
+} */
 
-#home-btn-container #home-btn:hover {
+#home-btn:hover {
 	cursor: pointer;
 	filter: var(--main-menu-icon-light-hover);}
+
+#home-btn-wrapper:hover {
+	scale: 150%;
+	position: fixed;
+}
 
 /* 
 	#home-btn-container::after {
@@ -82,7 +108,7 @@
 			content: attr(data-label);
 			position: relative;
 			top: -.6rem;
-			color: rgb(255, 255, 255);
+			color: var(--body-color);
 			opacity: var(--touch-value);  /* 0 for non-touch, 1 for touch */
 			transition: 300ms;}
 
@@ -101,7 +127,7 @@
 		filter: var(--main-menu-icon-light-hover);}
 
 #main-menu.open {transform: translateX(0px);}
-#main-menu.closed {transform: translateX(calc(-100% - var(--safe-inline)));}
+#main-menu.closed {transform: translateX(calc(-130% - var(--safe-inline)));}
 
 /* ---- DEV PANEL ---- */
 

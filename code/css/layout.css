@@ -159,7 +159,7 @@ header {
 		content: "";
 		float: right;
 		width: 0px;
-		height: var(--float-shim);   /* set var in HTML */
+		height: var(--float-shim); 
 	}
 
 .gallery {
