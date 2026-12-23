@@ -6,6 +6,8 @@
 	margin-left: 0px;
 	margin-right: 0px;
 	margin-top: 0px;
+
+	/* Keep content inside mobile phone chrome */
 	--safe-top: env(safe-area-inset-top, 0px);
 	--safe-right: env(safe-area-inset-right, 0px);
 	--safe-bottom: env(safe-area-inset-bottom, 0px);
@@ -19,8 +21,8 @@
 
 html::-webkit-scrollbar { display: none; }
 
-/* SAFE AREA HACK to hide main content behind device  */
-/* decorations and rounded corners */
+/* SAFE AREA HACK to hide main content behind device 
+	decorations and rounded corners */
 body::before {
 	content: "";
 	position: fixed;
@@ -28,33 +30,29 @@ body::before {
 	top: 0;
 	width: var(--safe-left);
 	height: 100svh;
-	background-color: var(--bg-color-site);
+	background-color: var(--site-bg-color);
 	pointer-events: none;
 	z-index: 1200;
 }
 
 html, body {
-	/* height: 100svh; */
 	scroll-behavior: smooth;
 	scroll-padding: 0;
 	overflow-x: hidden;
 	overflow-y: hidden;
 	touch-action: pan-y pinch-zoom;
-	/* background-color: rgba(255, 0, 0, 0.107); */
 	margin: 0px;}
 
-*::before, *::after {
-	box-sizing: border-box;
-	}
+*::before, *::after {box-sizing: border-box;}
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) { */
   /* .dictionary-container { */
 
     /* background: #cd6a3c; */
     /* color: #333344; */
     /* outline: 2px solid red; */
   /* } */
-}
+/* } */
 
 ul, ol {margin: 0px;}
 

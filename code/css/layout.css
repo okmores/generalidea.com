@@ -15,7 +15,7 @@ header {
 	text-align: center;
 	position: fixed;
 	width: 100%;
-	height: var(--main-menu-icon-size);
+	/* height: var(--main-menu-icon-size); */
 	padding-top: var(--safe-top);
 	box-sizing: border-box;
 	z-index: 1000;}
@@ -86,6 +86,19 @@ header {
    margin: auto;
 	align-self: center;
 }
+.PH-title-live {
+	grid-column: 2 / 3;
+	grid-row: 2 / 3;
+	font-size: calc(1rem + var(--viewport-size-factor) * 0.5);
+	font-weight: 300;
+	font-family: var(--font-serif);
+	font-kerning: auto;
+	font-style: italic;
+	/* text-transform: uppercase; */
+	/* color: #ccc; */
+	letter-spacing: .01em;
+	margin-top: calc(1rem + var(--viewport-size-factor) * 0.2)
+;}
 
 /* --- DICTIONARY --- */
 
@@ -114,7 +127,7 @@ header {
 	font-size: calc(1rem + var(--dictionary-font-factor));
 	text-align: justify;
 	font-kerning: normal;
-	line-height: 1;
+	line-height: 1.15;
 	inline-size: min(100%,500px);
 	max-block-size: calc(90svh);
 	overflow: hidden;

@@ -68,16 +68,21 @@
 		2. TAP TWO: if main menu is open, go to home page.
 	PAY ATTENTION: This is the home btn, not the main menu -->
 
-	<div id="home-btn-wrapper">
-		<nav id='home-btn-container' data-label="Home">
+	<div id="home-btn-mobile-wrapper">
+		<nav id='home-btn-container' 
+			class="Home btn icon"
+			data-label="Home"
+			aria-label="Home page button; also opens the main menu on hover or tap."
+			alt="Home page button">
 			<img
-				id='home-btn' class="home-btn-image"
+				id='home-btn' class="home-btn-image icon"
 				src="media/images/menu/GIBell02.svg"
 				alt="Home page button"
 				data-source="home-btn"
 				data-name="Home"
+				data-label="Home"
 				data-state = "closed"
-				class="home-btn btn"
+				class="Home btn icon"
 				aria-label="Home page button; also opens the main menu on hover or tap.">
 		</nav>
 	</div>
@@ -88,19 +93,18 @@
 			class='closed'
 			data-name="main-menu"
 			data-state = "closed"
-			data-timeoutID="0"
-			aria-label="Main menu">
+			data-timeoutID="0">
 
-			<div class='menu-items'>
+			<div class='main-menu-btn-group'>
 
-				<li class="Dictionary btn "  
+				<li class="Dictionary btn"  
 					data-label="Who?"
 					data-name="Dictionary">  
 					<img src="media/images/menu/Mortarboard.svg" 
 						alt="Go to Preuit's definition page"
 						data-source="main-menu" 
 						data-name="Dictionary" 
-						class="Dictionary">
+						class="Dictionary icon">
 				</li>
 			
 				<li class="Film btn "  
@@ -130,7 +134,7 @@
 						alt="Go to the photo gallery"
 						data-source="main-menu" 
 						data-name="Photo"
-						class="Photo btn">
+						class="Photo">
 				</li>
 			
 				<!-- <li class="Artist hide"  
@@ -150,7 +154,7 @@
 						alt="Go to the clients page"
 						data-source="main-menu" 
 						data-name="Clients"
-						class="Clients btn">
+						class="Clients">
 				</li>
 			
 				<li class="Contact btn "  
@@ -160,7 +164,7 @@
 						alt="Go to the contact page"
 						data-source="main-menu" 
 						data-name="Contact"
-						class="Contact btn">
+						class="Contact">
 				</li>
 			
 			</div> 
@@ -245,7 +249,9 @@
 	<section id="home" class="scroller-page "data-name='Home Page'>
 		<div class="full-page-wrapper">
 			<div class="home-content">
-				<h1 class="PH-name-live" alt="Preuit Holland"><span class="K-2">P</span>reuit Holland</h1>
+				<div class="PH-name-live" alt="Preuit Holland, Director..."><span class="K-2">P</span>reuit Holland
+				<div class="PH-title-live" alt="Film Director">Director/etc.</div>
+			</div>
 				<!-- <div class="bouncing-arrow"></div> -->
 				<!-- <img class="down-arrow" src="media/images/chrome/arrow_down_tall.svg" alt="scroll down"> -->
 			</div>
